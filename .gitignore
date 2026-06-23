@@ -1,0 +1,69 @@
+# ==============================
+# Environment & Secrets
+# ==============================
+.env
+*.env
+config.py
+settings.py
+*.secret
+*.key
+
+# ==============================
+# Python Virtual Environment
+# ==============================
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+pythonenv*/
+
+# ==============================
+# Python Cache & Compiled Files
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+eggs/
+*.egg
+*.whl
+
+# ==============================
+# IDE & Editor Settings
+# ==============================
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# ==============================
+# OS Generated Files
+# ==============================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
+# ==============================
+# Project Specific
+# ==============================
+# If you have any local test files or databases
+*.sqlite3
+*.db
+logs/
+temp/
+*.log
